@@ -1,0 +1,35 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(6, 97, 162);
+  height: 40px;
+  align-items: center;
+}
+.Brand_name {
+  font-size: 2.1rem;
+  color: white;
+  margin: 0px 0 0 50px;
+   font-family: "Roboto Condensed", sans-serif;
+}
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0px 50px 0 0;
+}
+.navbar ul li{
+      margin: 12px;
+      font-size: 13px;
+      list-style-type: none;
+      color: white;
+      cursor: pointer;
+       font-family: "Roboto Condensed", sans-serif;
+}
+.navbar ul li a{
+  text-decoration: none;
+  color: white;
+}

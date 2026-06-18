@@ -1,0 +1,78 @@
+.hero-explore{
+      display: flex;
+      align-items: center;
+      position: absolute;
+      left: 8%;
+      top: 76%;
+}
+.hero-explore p{
+      padding: 10px 50px 10px 22px ;
+      background: white;
+      border-radius: 40px;
+      font-size: 1.2rem;
+      font-family: "Roboto Condensed", sans-serif;
+}
+.hero-explore img {
+      position: absolute;
+      margin-left: 180px;
+      width: 40px;
+      height: 40px;
+}
+
+.play{
+display: flex;
+align-items: center;
+}
+.play p {
+      font-size: 2rem;
+      color: white;
+      margin: 10px;
+      font-family: "Roboto Condensed", sans-serif;
+}
+
+.play{
+      position: absolute;
+      bottom: 50px;
+      right: 70px;
+      cursor:pointer;
+      gap: 15px;
+
+}
+
+.hero-text{
+      position: absolute;
+      top: 30%;
+      left: 8%;
+}
+.hero-text p{
+      color: white;
+      font-size: 4.8rem;
+      line-height: 5rem;
+       font-family: "Roboto Condensed", sans-serif;
+}
+
+
+.hero-dots {
+  display: flex;
+  justify-content: center; 
+  gap: 10px; 
+  list-style: none;
+  padding: 0;
+  margin: 0; 
+  position: absolute;
+ bottom: 30px;
+ left: 150px;
+}
+
+.hero-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: lightgray;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.hero-dot.orange {
+  background-color: orange;
+}
